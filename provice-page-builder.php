@@ -37,7 +37,6 @@ add_action( 'plugins_loaded', 'provice_page_builder_init' );
 // Activation hook
 register_activation_hook( __FILE__, 'provice_page_builder_activate' );
 function provice_page_builder_activate() {
-    // Create required tables or options
     update_option( 'provice_pb_activated', true );
 }
 

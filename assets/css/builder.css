@@ -1,0 +1,174 @@
+/* Provice Page Builder - Admin Editor Styles */
+
+.provice-pb-container {
+    display: flex;
+    height: 100vh;
+    background: #f5f5f5;
+}
+
+.provice-pb-editor {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.ppb-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.ppb-toolbar button {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.ppb-toolbar button:hover {
+    background: #f0f0f0;
+    border-color: #999;
+}
+
+.ppb-toolbar button:active {
+    background: #e0e0e0;
+}
+
+.ppb-canvas {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.ppb-element {
+    position: relative;
+    padding: 10px;
+    margin: 10px 0;
+    background: #fff;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ppb-element:hover {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.ppb-element.selected {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+    background: #f8f9fa;
+}
+
+.ppb-element-controls {
+    display: flex;
+    gap: 5px;
+    justify-content: flex-end;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.ppb-element:hover .ppb-element-controls {
+    opacity: 1;
+}
+
+.ppb-element-controls button {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 12px;
+    transition: all 0.2s ease;
+}
+
+.ppb-element-controls button:hover {
+    background: #f0f0f0;
+    border-color: #999;
+}
+
+.ppb-sidebar {
+    width: 300px;
+    background: #fff;
+    border-left: 1px solid #ddd;
+    overflow-y: auto;
+}
+
+.ppb-sidebar-section {
+    border-bottom: 1px solid #eee;
+    padding: 15px;
+}
+
+.ppb-sidebar-section h3 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.ppb-widget-item {
+    padding: 10px;
+    margin: 5px 0;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: move;
+    font-size: 12px;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.ppb-widget-item:hover {
+    background: #e3f2fd;
+    border-color: #007bff;
+}
+
+.ppb-control-group {
+    margin-bottom: 15px;
+}
+
+.ppb-control-label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #333;
+}
+
+.ppb-control-input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.ppb-control-input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .provice-pb-container {
+        flex-direction: column;
+    }
+    
+    .ppb-sidebar {
+        width: 100%;
+        border-left: none;
+        border-top: 1px solid #ddd;
+    }
+}

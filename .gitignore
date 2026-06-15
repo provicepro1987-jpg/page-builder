@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+/dist/
+/build/
+
+# Dependencies
+composer.lock
+package-lock.json
+
+# WordPress
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/readme.html
+.htaccess
+wp-config.php

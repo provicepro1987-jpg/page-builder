@@ -1,0 +1,32 @@
+{
+  "name": "provice-page-builder",
+  "version": "1.0.0",
+  "description": "A powerful drag-and-drop page builder for WordPress",
+  "main": "assets/js/builder.js",
+  "scripts": {
+    "dev": "webpack --mode development --watch",
+    "build": "webpack --mode production",
+    "watch": "webpack --mode development --watch"
+  },
+  "keywords": [
+    "wordpress",
+    "page-builder",
+    "drag-drop",
+    "react"
+  ],
+  "author": "Adnan Ullah",
+  "license": "GPL-2.0+",
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@babel/preset-react": "^7.18.0",
+    "babel-loader": "^9.1.0",
+    "css-loader": "^6.7.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sass": "^1.57.0",
+    "sass-loader": "^13.2.0",
+    "style-loader": "^3.3.0",
+    "webpack": "^5.75.0",
+    "webpack-cli": "^5.0.0"
+  }
+}
